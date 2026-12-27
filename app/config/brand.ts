@@ -18,8 +18,13 @@ export const BRAND_CONFIG = {
   location: {
     city: "Yenagoa",
     country: "Nigeria",
-    address: ", Lagos",
-    serviceAreas: ["Yenagoa", "Port Harcourt", "Lagos", "Nationwide Projects"],
+    address: "Yenagoa, Bayelsa",
+    serviceAreas: [
+      "Yenagoa, Bayelsa",
+      "Delta State",
+      "Port Harcourt",
+      "Nationwide Projects",
+    ],
   },
   /** Direct contact channels */
   contact: {

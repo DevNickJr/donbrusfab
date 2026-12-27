@@ -40,7 +40,7 @@ export const metadata: Metadata = {
   keywords: [
     BRAND_CONFIG.name,
     "Aluminum Fabrication Nigeria",
-    "Casement and Sliding Windows Lagos",
+    "Casement and Sliding Windows Nigeria",
     "Curtain Wall Installation Nigeria",
     "Automatic Sensor Doors Nigeria",
     "Building Project Management Nigeria",

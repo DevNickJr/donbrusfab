@@ -120,12 +120,23 @@ export default function AdminLayout({ children }: { children: ReactNode }) {
           {/* Admin Sidebar */}
           <aside className="space-y-6 lg:col-span-3">
             <div className="border border-charcoal bg-charcoal p-6 text-white">
-              <p className="font-mono text-[10px] uppercase tracking-[0.24em] text-orange">
-                Control Room
-              </p>
-              <h2 className="mt-1 font-display text-2xl font-bold">
-                {BRAND_CONFIG.name}
-              </h2>
+              <div className="flex items-center gap-3">
+                <div className="flex h-11 w-11 shrink-0 items-center justify-center bg-white/95 p-1">
+                  <img
+                    src="/logo-no-bg.png"
+                    alt={`${BRAND_CONFIG.name} logo`}
+                    className="h-full w-full object-contain"
+                  />
+                </div>
+                <div>
+                  <p className="font-mono text-[10px] uppercase tracking-[0.24em] text-orange">
+                    Control Room
+                  </p>
+                  <h2 className="mt-0.5 font-display text-xl font-bold">
+                    {BRAND_CONFIG.name}
+                  </h2>
+                </div>
+              </div>
               <div className="mt-4 space-y-2 border-t border-white/10 pt-4 font-mono text-[10px]">
                 <p className="flex items-center justify-between">
                   <span className="inline-flex items-center gap-1.5 text-aluminum">
@@ -142,8 +153,8 @@ export default function AdminLayout({ children }: { children: ReactNode }) {
                     {overview?.mongoConnected
                       ? "Connected"
                       : overview?.mongoConfigured
-                      ? "Error"
-                      : "Unset"}
+                        ? "Error"
+                        : "Unset"}
                   </span>
                 </p>
                 <p className="flex items-center justify-between">

@@ -247,7 +247,7 @@ export function QuoteRequestSection() {
                       </label>
                       <Input
                         required
-                        placeholder="e.g. Lekki Phase 1, Lagos"
+                        placeholder="e.g. Kpansia, Yenagoa, Bayelsa"
                         value={location}
                         onChange={(e) => setLocation(e.target.value)}
                       />

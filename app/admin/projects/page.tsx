@@ -149,7 +149,7 @@ export default function AdminProjectsPage() {
                 required
                 value={location}
                 onChange={(e) => setLocation(e.target.value)}
-                placeholder="Lekki, Lagos"
+                placeholder="Yenagoa, Bayelsa"
               />
             </div>
             <div className="space-y-1.5">
