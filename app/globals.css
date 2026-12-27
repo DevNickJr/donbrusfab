@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f6f7f9;
+  --surface: #eceff4;
+  --surface-elevated: #ffffff;
+  --foreground: #14171c;
+  --muted-foreground: #525b68;
+  --border: #d5dbe3;
+  --aluminum: #c4ccd6;
+  --charcoal: #14171c;
+  --graphite: #232830;
+  --navy: #0f2942;
+  --safety-orange: #e85d04;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-elevated: var(--surface-elevated);
+  --color-foreground: var(--foreground);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-aluminum: var(--aluminum);
+  --color-charcoal: var(--charcoal);
+  --color-graphite: var(--graphite);
+  --color-navy: var(--navy);
+  --color-orange: var(--safety-orange);
+  --font-sans: var(--font-plus-jakarta), system-ui, sans-serif;
+  --font-display: var(--font-space-grotesk), system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--background);
+  color: var(--foreground);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+::selection {
+  background-color: rgba(232, 93, 4, 0.18);
+  color: #14171c;
+}
+
+/* Subtle architectural blueprint grid */
+.bg-blueprint-grid {
+  background-image:
+    linear-gradient(to right, rgba(15, 41, 66, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 41, 66, 0.05) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.bg-metallic-sheen {
+  background: linear-gradient(
+    135deg,
+    #14171c 0%,
+    #1e242d 45%,
+    #0f2942 100%
+  );
+}
